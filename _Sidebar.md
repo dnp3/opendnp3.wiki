@@ -1,2 +1,2 @@
 TOC
-* [Project layout](Project-organization)
+* [[Project Layout|Project-organization]]
