@@ -8,4 +8,4 @@ The usage of boost has been substantially reduced from the original open source 
 
 ## Platforms besides Windows and Linux
 
-In theory, the library ought to work on MacOS and a host of other platforms supported by BOOST, but no one has tried it yet. Be the first!
+In theory, the library should work on MacOS and a host of other platforms supported by BOOST, but no one has tried it yet. Be the first!
