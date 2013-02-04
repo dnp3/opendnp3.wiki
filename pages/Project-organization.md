@@ -16,8 +16,8 @@
 
 ### Here's what the minor directories are for
 ```java
-/config                  // visual studio property sheets, and various other config items
+/config                  // visual studio property sheets mostly
 /scripts                 // install scripts for boost if you MUST do this manually
 /m4                      // autotools macros
-/profile                 // stuff to generate device profile documents (not up-to-date)
+/profile                 // device profile documents (not up-to-date)
 ```
