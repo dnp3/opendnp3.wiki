@@ -1,6 +1,6 @@
 The main directories in the root of the project are organized by language:
 
-```java
+```haskell
 /cpp                     // root for all c++ source code
   /src/opendnp3          // the core library
   /tests                 // tests of the core library (boost::unit_test_framework)
