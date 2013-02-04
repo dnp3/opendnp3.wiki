@@ -3,3 +3,5 @@ TOC
 * [[Prerequisites]]
     * [[Linux|Prerequisites-on-Linux]]
     * [[Windows|Prerequisites-on-Windows]]
+* Building
+    * [[Linux|Building-on-Linux]]
