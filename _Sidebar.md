@@ -5,3 +5,4 @@ TOC
     * [[Windows|Prerequisites-on-Windows]]
 * Building
     * [[Linux|Building-on-Linux]]
+    * [[Windows|Building-on-Windows]]
