@@ -22,3 +22,5 @@ This will produce and run an executable called dnp3test that uses boost::unit_te
 ```
 dnp3test --show_progress
 ```
+
+Once you have the library installed, you may also want to check out the demo programs. They use a separate autotools instance in cpp/demos. The reason this is done this way is so that during development the demos can be used a test that the main toolchain is properly installing the right libraries and headers.
