@@ -1,6 +1,6 @@
 ## C++11
 
-The core library written in C++, but makes use of more and more C++11 features all the time. This makes the code faster and easier to understand, but you do need a C++11 compiler. On Linux this means G++ >= 4.6.x (Clang will be tried shortly) and on windows this means Visual Studio 12 (VC++11).
+The core library written in C++, but makes use of more and more C++11 features all the time. This makes the code faster and easier to understand, but you do need a C++11 compiler.
 
 ## Boost libraries >= version 1.52.0
 
