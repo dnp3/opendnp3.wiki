@@ -15,3 +15,7 @@ Most developers already have this installed, but here are some platform specific
 ```
 $ sudo apt-get install autotools-dev
 ```
+
+## Java (optional)
+
+You need at lea
