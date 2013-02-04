@@ -1,6 +1,6 @@
 ### The main directories are organized by language:
 
-```
+```java
 /cpp                     // root for all c++ source code
   /src/opendnp3          // the core library
   /tests                 // tests of the core library
@@ -15,7 +15,7 @@
 ```
 
 ### Minor directories:
-```
+```java
 /config                  // visual studio property sheets mostly
 /scripts                 // install scripts for Boost if you MUST
 /m4                      // autotools macros
