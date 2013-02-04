@@ -18,5 +18,10 @@ If you want to build the java bindings shared library you need at least JDK 1.6.
 JAVA_HOME = <root directory of the jdk installation>
 ```
 
-On windows this might be something like: C:\Program Files (x86)\Java\jdk1.7.0_11
-On linux this might be something like: /usr/lib/jvm/java-7-oracle
+On windows this might be something like:
+
+'C:\Program Files (x86)\Java\jdk1.7.0_11
+
+On linux this might be something like: 
+
+`/usr/lib/jvm/java-7-oracle
