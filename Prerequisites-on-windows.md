@@ -21,8 +21,8 @@ If you want to build the java bindings, you need to download a JDK >= v1.6. Othe
 
 With the JDK installed, define the following environment variable:
 
-'''
+```
 JAVA_HOME = <root directory of the jdk installation>
-'''
+```
 
 On my machine this is something like C:\Program Files (x86)\Java\jdk1.7.0_11
