@@ -7,7 +7,7 @@ basic build and install
 ```
 $ autoreconf -i -f 
 $ ./configure
-$ make -j <# of cores: will speed up the build>
+$ make -j <parallelism, 1.5x times number of cores/cpus>
 $ sudo make install
 ```
 
