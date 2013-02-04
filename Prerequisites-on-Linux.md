@@ -9,4 +9,9 @@ $ sudo apt-get install g++-4.6
 
 ## GNU autotools
 
-Most developers already have this installed, but in case you don't here are some helpful hints
+Most developers already have this installed, but here are some platform specific hints.
+
+**Ubuntu 12.04**
+```
+$ sudo apt-get install autotools-dev
+```
