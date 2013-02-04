@@ -4,10 +4,13 @@ This ships with VC++11 and support for all the C++11 goodness. No plugins or any
 
 ## Boost
 
-Installing Boost is pretty easy once you have VS installed. You can actually use the installer from [BoostPro](http://www.boostpro.com/download/) once they have one for Boost 1.52.0. Otherwise, you can build from source like this:
+Installing Boost is pretty easy once you have VS installed. You can actually use the installer from [BoostPro](http://www.boostpro.com/download/) once they have one for Boost 1.52.0. Otherwise, you can build from source by following the directions [here](http://www.boost.org/doc/libs/1_53_0/more/getting_started/windows.html). Just be aware that you don't need all of boost if you want to save some time. When it comes time to run bjam.exe, your command line should look something like this:
 
-* download the windows zip file from the [Boost website](http://www.boost.org) and unzip it
-* Under Programs-> Microsoft Visual Studio 2012 -> Visual Studio Tools, run the appropriate developer environment for the type of libraries you want to build
+```
+bjam.exe toolset=msvc link=shared --with-system --with-test
+```
+
+You can put the headers and libraries anywhere you like, but you must define two environment variables that Visual Studio will be looking for:
 
 
 
