@@ -1,2 +1,2 @@
 TOC
-* [Project layout](Project-organization.md)
+* [Project layout](Project-organization)
