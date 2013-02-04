@@ -11,5 +11,14 @@ $ make -j <parallelism, 1.5x times number of cores/cpus>
 $ sudo make install
 ```
 
+If you want to run the unit tests, you can type
 
+```
+$ make check
+```
 
+This will produce and run an executable called dnp3test that uses boost::unit_test_framework command line arguments. Extensive documentation on this can be found [here](http://www.boost.org/doc/libs/1_53_0/libs/test/doc/html/index.html), but a good default invocation so that you can see a progress bar is:
+
+```
+dnp3test --show_progress
+```
