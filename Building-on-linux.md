@@ -2,7 +2,7 @@ The build process on Linux should be very familiar. To start either clone the gi
 
 Once you're in the main source directory:
 
-basic build and install
+To build the libraries and install them + the headers:
 
 ```
 $ autoreconf -i -f 
@@ -11,6 +11,6 @@ $ make -j <parallelism, 1.5x times number of cores/cpus>
 $ sudo make install
 ```
 
-
+The default prefix is set for Ubuntu (/usr) so you may need to adjust this for another Linux distribution so that headers and libraries get sent to the right place.
 
 
