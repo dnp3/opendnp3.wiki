@@ -1,4 +1,4 @@
-### The main directories in the root of the project are organized by language:
+### The main directories are organized by language:
 
 ```java
 /cpp                     // root for all c++ source code
