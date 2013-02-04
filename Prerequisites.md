@@ -9,3 +9,8 @@ The usage of boost has been substantially reduced from the original open source 
 ## Platforms besides Windows and Linux
 
 In theory, the library should work on MacOS and a host of other platforms supported by BOOST, but no one has tried it yet. Be the first!
+
+## Java (optional)
+
+If you want to build the java bindings shared library you need at least JDK 1.6. For either build system to find the jni headers you need to define the JAVA_HOME environment variable:
+
