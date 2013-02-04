@@ -1,1 +1,1 @@
-If you've set the three environment variables BOOST_INCLUDE, BOOST_LIB, and JAVA_HOME (optional) as described [[here|Prerequisites-windows]] the solution file should build without incident.
+If you've set the three environment variables BOOST_INCLUDE, BOOST_LIB, and JAVA_HOME (optional) as described [[here|Prerequisites-on-windows]] the solution file should build without incident.
