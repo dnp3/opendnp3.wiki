@@ -17,12 +17,5 @@ BOOST_LIB = <path where the boost libraries were built>
 
 ## Java (optional)
 
-If you want to build the java bindings, you need to download a JDK >= v1.6. Otherwise just unload the dnp3java project from your solution.
+If you don't want to build the java binding just unload the dnp3java project from your solution.
 
-With the JDK installed, define the following environment variable so that visual studio can find the jni headers:
-
-```
-JAVA_HOME = <root directory of the jdk installation>
-```
-
-On my machine this is something like C:\Program Files (x86)\Java\jdk1.7.0_11
