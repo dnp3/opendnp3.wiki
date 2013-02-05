@@ -1,0 +1,1 @@
+## All programs need an entry point. Here are the simplest possible programs.
