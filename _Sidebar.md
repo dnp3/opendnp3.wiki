@@ -6,5 +6,6 @@ Table of Contents
 * Building
     * [[Linux|Building-on-Linux]]
     * [[Windows|Building-on-Windows]]
+* [[Java|Java-support]]
 * Developing
     * [[DNP3Manger / Thread Pool|DNP3Manager-and-the-Thread-Pool]]
