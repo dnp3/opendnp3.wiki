@@ -4,7 +4,7 @@ Table of Contents
     * [[Linux|Prerequisites-on-Linux]]
     * [[Windows|Prerequisites-on-Windows]]
 * [[Building on Linux|Building-on-Linux]]
-* [[Windows|Building-on-Windows]]
+* [[Building on Windows|Building-on-Windows]]
 * [[Java|Java-support]]
     * [[Deploying the .so on Linux]]
     * [[Deploying the .dll on Windows]]
