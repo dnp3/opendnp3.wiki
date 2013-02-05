@@ -8,5 +8,5 @@ Table of Contents
 * [[Java|Java-support]]
     * [[Deploying the .so on Linux]]
     * [[Deploying the .dll on Windows]]
-* [[Developing]]
+* [[Writing applications|Writing-applications]]
     * [[DNP3Manger / Thread Pool|DNP3Manager-and-the-Thread-Pool]]
