@@ -1,0 +1,1 @@
+Java support is accomplished via a technology called Java Native Interface (JNI). You don't really need to know anything about JNI to use the library from Java, but it is good to understand a little about what's going on so you can properly build it an deploy it. 
