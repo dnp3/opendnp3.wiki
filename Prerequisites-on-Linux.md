@@ -20,9 +20,9 @@ $ sudo apt-get install autotools-dev
 Linux distros (Ubuntu 12.04) haven't caught up to boost 1.52.0 yet. You need to build from source but its pretty easy:
 
 ```
-wget http://sourceforge.net/projects/boost/files/boost/1.52.0/boost_1_52_0.tar.gz/download -O boost.tar.gz
-tar -xf boost.tar.gz
-cd boost
-./booststrap
-./bjam 
+$ wget http://sourceforge.net/projects/boost/files/boost/1.52.0/boost_1_52_0.tar.gz/download -O boost.tar.gz
+$ tar -xf boost.tar.gz
+$ cd boost
+$ ./booststrap
+$ ./bjam 
 ```
