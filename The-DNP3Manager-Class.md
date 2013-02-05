@@ -9,7 +9,7 @@ using namespace opendnp3;
 
 int main(int argc, char* argv[])
 {
-  DNP3Manager mgr(std::thread::hardware_concurrency());
+  DNP3Manager manager(std::thread::hardware_concurrency());
 }
 ```
 
@@ -37,7 +37,8 @@ class Main
 {
         static void Main(string[] args)
         {
-            var mgr = new DNP3Manager(Environment.ProcessorCount);
+            var manager = new DNP3Manager(Environment.ProcessorCount);
+            manager.Shutdown();
         }
 }
 ```
