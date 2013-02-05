@@ -12,3 +12,5 @@ There are two components to the java bindings. The java part will look and feel 
         </dependency>
 </dependencies>
 ```
+
+The second part of the bindings is a native shared library that implements some of the functions marked 'native' in the java source code. Think of it like an interface that the cpp code has to meet. You really never want to have to learn this technology. It works, it performs, but it's not fun to write.
