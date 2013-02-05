@@ -4,15 +4,15 @@ The manager that you created previously is now ready to have some channels bound
 
 ```c++
 //C++11
-auto client = manager.AddTCPClient("tcpclient", LEV_INFO, 3000, "127.0.0.1", 20000);
+auto client = manager.AddTCPClient("tcpclient", LEV_INFO, 5000, "127.0.0.1", 20000);
 ```
 
 ```java
 //java
-Channel client = manager.addTCPClient("tcpclient", LEV_INFO, 3000, "127.0.0.1", 20000);
+Channel client = manager.addTCPClient("tcpclient", LogLevel.INFO, 5000, "127.0.0.1", 20000);
 ```
 
 ```csharp
 //C#
-var client = manager.AddTCPClient("tcpclient", LEV_INFO, 3000, "127.0.0.1", 20000);
+var channel = mgr.AddTCPClient("tcpclient", LogLevel.INFO, 5000, "127.0.0.1", 20000);
 ```
