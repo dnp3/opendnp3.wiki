@@ -13,7 +13,7 @@ There are two components to the java bindings. The java part will look and feel 
 </dependencies>
 ```
 
-The second part of the bindings is a native shared library that implements some of the functions marked 'native' in the java source code. Think of it like an interface that the cpp code has to meet. You really never want to have to learn this technology. It works, it performs, but it's not fun to write. At run-time, a static initializer is called to load the library -before any of the native methods can be called.
+The second part of the bindings is a native shared library that implements some of the functions marked 'native' in the java source code. Think of it like an interface that the cpp code has to meet. You really never want to have to learn this technology. It works, it performs, but it's not fun to write. At run-time, a static initializer is called to load the library before any of the native methods can be called.
 
 ```java
 static {
@@ -23,3 +23,5 @@ static {
   }
 }
 ```
+
+Notice that there's a property that you can set to suppress the static loading.  This is important for OSGi containers as you'll need to load the library on the right class-loader. If you don't know what OSGi is don't worry about how and when the library gets loaded, just make sure you have the right shared library built and installed. 
