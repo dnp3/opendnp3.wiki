@@ -21,9 +21,9 @@ Linux distros (Ubuntu 12.04) haven't caught up to boost 1.52.0 yet. You need to 
 
 ```
 $ wget http://sourceforge.net/projects/boost/files/boost/1.52.0/boost_1_52_0.tar.gz/download -O boost.tar.gz
-$ tar -xf boost.tar.gz
-$ cd boost
-$ ./booststrap
+$ tar -xvf boost.tar.gz
+$ cd boost_1_52_0
+$ ./booststrap.sh
 $ ./bjam --with-system --with-test
 $ sudo bjam install
 ```
