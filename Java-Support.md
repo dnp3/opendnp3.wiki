@@ -24,4 +24,4 @@ static {
 }
 ```
 
-Notice that there's a property that you can set to suppress the static loading.  This is important for OSGi containers as you'll need to load the library on the right class-loader. If you don't know what OSGi is don't worry about how and when the library gets loaded, just make sure you have the right shared library built and installed. 
+Notice that there's a property that you can set to suppress the static loading.  This is important for OSGi containers as you'll need to load the library on the right class-loader. Most users will never have to worry about this detail, but having an override can be important.
