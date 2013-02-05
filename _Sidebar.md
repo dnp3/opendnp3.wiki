@@ -7,5 +7,6 @@ Table of Contents
     * [[Linux|Building-on-Linux]]
     * [[Windows|Building-on-Windows]]
 * [[Java|Java-support]]
+    * [[Deploying the .so on Linux]]
 * Developing
     * [[DNP3Manger / Thread Pool|DNP3Manager-and-the-Thread-Pool]]
