@@ -38,7 +38,6 @@ class Main
         static void Main(string[] args)
         {
             var manager = new DNP3Manager(Environment.ProcessorCount);
-            manager.Shutdown();
         }
 }
 ```
