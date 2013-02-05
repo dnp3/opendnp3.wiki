@@ -14,5 +14,5 @@ Channel client = manager.addTCPClient("tcpclient", LogLevel.INFO, 5000, "127.0.0
 
 ```csharp
 //C#
-var channel = mgr.AddTCPClient("tcpclient", LogLevel.INFO, 5000, "127.0.0.1", 20000);
+IChannel channel = mgr.AddTCPClient("tcpclient", LogLevel.INFO, 5000, "127.0.0.1", 20000);
 ```
