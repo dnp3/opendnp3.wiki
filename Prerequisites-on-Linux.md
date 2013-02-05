@@ -24,6 +24,6 @@ $ wget http://sourceforge.net/projects/boost/files/boost/1.52.0/boost_1_52_0.tar
 $ tar -xf boost.tar.gz
 $ cd boost
 $ ./booststrap
-$ ./bjam toolset=g++ --with-system --with-test
+$ ./bjam --with-system --with-test
 $ sudo bjam install
 ```
