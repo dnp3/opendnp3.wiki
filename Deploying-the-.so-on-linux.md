@@ -7,3 +7,10 @@ $ sudo make install
 ```
 
 Two things to note. You can specify _which_ java, since a macro in configure looks for your jdk directory based on the location of javac. Secondly, the shared library libopendnp3java.so depends on the presence of the core C++ library libopendnp3.so. You must have both of these installed as loading the java library will automatically load the other since they're libtool libraries.
+
+The best way to verify that you've installed the library correctly is to run the maven test suite by invoking:
+
+```
+$ cd java/maven
+$ mvn test
+```
