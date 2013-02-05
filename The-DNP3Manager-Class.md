@@ -25,3 +25,13 @@ public class Main {
     }
 }
 ```
+
+```C#
+class Main 
+{
+        static void Main(string[] args)
+        {
+            var mgr = new DNP3Manager(Environment.ProcessorCount);
+        }
+}
+```
