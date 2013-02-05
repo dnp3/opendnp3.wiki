@@ -18,7 +18,8 @@ int main(int argc, char* argv[])
 import com.automatak.dnp3.DNP3Manager;
 import com.automatak.dnp3.impl.DNP3ManagerFactory;
 
-public class Main {
+public class Main 
+{
 
     public static void main(String[] args)
     {
