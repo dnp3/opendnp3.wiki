@@ -1,4 +1,4 @@
-TOC
+Table of Contents
 * [[Project Layout|Project-Layout]]
 * [[Prerequisites]]
     * [[Linux|Prerequisites-on-Linux]]
