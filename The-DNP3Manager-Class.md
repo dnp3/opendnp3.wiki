@@ -5,6 +5,8 @@ All opendnp3 programs, regardless of how complex they and how many devices they'
 #include <opendnp3/DNP3Manager.h>
 #include <thread>
 
+using namespace opendnp3;
+
 int main(int argc, char* argv[])
 {
   DNP3Manager mgr(std::thread::hardware_concurrency());
@@ -27,6 +29,9 @@ public class Main {
 ```
 
 ```C#
+using DNP3.Adapter;
+using DNP3.Interface;
+
 class Main 
 {
         static void Main(string[] args)
