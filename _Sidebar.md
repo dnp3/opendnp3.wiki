@@ -7,4 +7,4 @@ Table of Contents
     * [[Linux|Building-on-Linux]]
     * [[Windows|Building-on-Windows]]
 * Developing
-    * [[The DNP3Manager Class]]
+    * [[DNP3Manger / Thread Pool|DNP3Manager-and-the-Thread-Pool]]
