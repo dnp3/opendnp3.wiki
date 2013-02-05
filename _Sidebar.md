@@ -6,3 +6,5 @@ Table of Contents
 * Building
     * [[Linux|Building-on-Linux]]
     * [[Windows|Building-on-Windows]]
+* Developing
+    * [[The DNP3Manager Class]]
