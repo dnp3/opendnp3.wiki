@@ -17,7 +17,12 @@ $ sudo apt-get install autoconf libtool
 ```
 
 ## Boost
-Linux distros (Ubuntu 12.04) haven't caught up to boost 1.52.0 yet. You need to build from source but its pretty easy:
+Most linux distros have packages for at least 1.50.0.
+```
+$ sudo apt-get install liboost-1.50-all-dev
+```
+
+If you want to install the latest and greatest you need to build from source but its pretty easy:
 
 ```
 $ wget http://sourceforge.net/projects/boost/files/boost/1.52.0/boost_1_52_0.tar.gz/download -O boost.tar.gz
