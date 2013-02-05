@@ -1,10 +1,10 @@
-## g++ >= 4.6.x
+## g++ 4.7.x
 
 The reason the compiler support required is so cutting edge is because of C++11. This was done primarily to reduce the required pieces of Boost. Installation may vary from platform to platform.
 
 **Ubuntu 12.04**
 ```
-$ sudo apt-get install g++-4.6
+$ sudo apt-get install g++-4.7
 ```
 
 ## GNU autotools
