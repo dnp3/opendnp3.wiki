@@ -13,7 +13,7 @@ Most developers already have this installed, but here are some platform specific
 
 **Ubuntu 12.04**
 ```
-$ sudo apt-get install autotools-dev
+$ sudo apt-get install autoconf libtool
 ```
 
 ## Boost
