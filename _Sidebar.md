@@ -3,11 +3,10 @@ Table of Contents
 * [[Prerequisites]]
     * [[Linux|Prerequisites-on-Linux]]
     * [[Windows|Prerequisites-on-Windows]]
-* Building
-    * [[Linux|Building-on-Linux]]
-    * [[Windows|Building-on-Windows]]
+* [[Building on Linux|Building-on-Linux]]
+* [[Windows|Building-on-Windows]]
 * [[Java|Java-support]]
     * [[Deploying the .so on Linux]]
     * [[Deploying the .dll on Windows]]
-* Developing
+* [[Developing]]
     * [[DNP3Manger / Thread Pool|DNP3Manager-and-the-Thread-Pool]]
