@@ -10,3 +10,4 @@ Table of Contents
     * [[Deploying the .dll on Windows]]
 * [[Writing applications|Writing-applications]]
     * [[DNP3Manger / Thread Pool|DNP3Manager-and-the-Thread-Pool]]
+    * [[Creating channels]]
