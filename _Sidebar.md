@@ -8,5 +8,6 @@ Table of Contents
     * [[Windows|Building-on-Windows]]
 * [[Java|Java-support]]
     * [[Deploying the .so on Linux]]
+    * [[Deploying the .dll on Windows]]
 * Developing
     * [[DNP3Manger / Thread Pool|DNP3Manager-and-the-Thread-Pool]]
