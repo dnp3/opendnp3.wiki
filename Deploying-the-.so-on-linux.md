@@ -11,6 +11,6 @@ Two things to note. You can specify _which_ java, since a macro in configure loo
 The best way to verify that you've installed the library correctly is to run the maven test suite by invoking:
 
 ```
-$ cd java/maven
+$ cd java
 $ mvn test
 ```
