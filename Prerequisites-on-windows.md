@@ -12,9 +12,10 @@ bjam.exe toolset=msvc link=shared --with-system --with-test
 
 You can put the headers and libraries anywhere you like, but you must define two environment variables that Visual Studio will be looking for:
 
+```
 BOOST_INCLUDE = <path to the 'include' sub-directory of the boost distribution>
 BOOST_LIB = <path where the boost libraries were built>
-
+```
 ## Java (optional)
 
 If you don't want to build the java binding just unload the dnp3java project from your solution.
