@@ -38,7 +38,7 @@ class Main
 {
         static void Main(string[] args)
         {
-            var manager = new DNP3Manager(Environment.ProcessorCount);
+            var manager = DNP3ManagerFactory.CreateManager(Environment.ProcessorCount);
         }
 }
 ```
