@@ -18,5 +18,5 @@ BOOST_LIB = <path where the boost libraries were built or deployed>
 ```
 ## Java (optional)
 
-If you don't want to build the java binding just unload the dnp3java project from your solution. If you do, set the JAVA_HOME environment variable.
+If you don't want to build the java binding just unload the dnp3java project from your solution. If you do, set the JAVA_HOME environment variable so that the compiler can find the JNI includes.
 
