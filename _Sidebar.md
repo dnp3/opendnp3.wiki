@@ -2,7 +2,7 @@ Table of Contents
 * [[Introduction to DNP3|Home]]
     * [[Compared to Modbus]]
     * [[Compared to IEC61850]]
-* [[Introduction to opendnp3]]
+* [[Introduction to OpenDNP3]]
 * [[Project layout|Project-Layout]]
 * [[Prerequisites]]
     * [[Linux|Prerequisites-on-Linux]]
