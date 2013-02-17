@@ -15,7 +15,13 @@ enum ChannelState {
 };
 ```
 
-Binding a listener is done idiomatically for each language. C++11 uses lambdas, C# uses delegates, and Java uses a callback interface. You may bind a state listener at any time before or after a stack is added to channel. All callbacks will come from the underlying thread pool and you will always receive the current state immediately after you bind the listener. You never have to 'ask' for the current state.
+Binding a listener is done idiomatically for each language. C++11 uses lambdas, C# uses delegates, and Java uses a callback interface. You may bind a state listener at any time before or after a stack is added to channel. All callbacks will come from the underlying thread pool and you will always receive the current state immediately after you bind the listener. You never have to 'ask' for the current state. In the following examples, assume that we already acquired a channel interface (client, server, serial, etc) from the DNP3Manager root class. The callbacks here just print the state to console, but you can do anything with the state. React to it in some, display it to an operator, etc. It's key to remember, however, that your callbacks should be short. During the callback, the thread from the pool that runs that channel can't do any other work. If you need to do any kind of long or blocking operation like writing the state to a database, it's best to marshall the event to a different thread.
 
+```cpp
+//C++11
+pChannel->AddStateListener([](ChannelState state){
+  std::cout << "Channel state: " << ConvertChannelStateToString(state) << std::endl;
+});
+```
 
 
