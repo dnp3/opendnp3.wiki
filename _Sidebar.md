@@ -1,5 +1,6 @@
 Table of Contents
-* [[Introduction|Home]]
+* [[Introduction to DNP3|Home]]
+    * [[Compared to Modbus]]
 * [[Project Layout|Project-Layout]]
 * [[Prerequisites]]
     * [[Linux|Prerequisites-on-Linux]]
