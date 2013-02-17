@@ -34,6 +34,7 @@ channel.addStateListener(new ChannelStateListener() {
 });
 ```
 
-```csharp using an Action lambda
+```csharp
+// csharp using an Action lambda
 channel.AddStateListener(state => Console.WriteLine("Channel state: " + state));
 ```
