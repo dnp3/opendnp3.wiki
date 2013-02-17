@@ -6,4 +6,4 @@ DNP3 (IEEE-1815, latest revision 2012) is a telemetry (aka SCADA) protocol. As s
 
 There are a number of ways that DNP3 differs from Modbus:
 * Measurement data in dnp3 occurs in **_events_**. This means that an outstation is aware of which measurements a master has received and is able to only report the changes. This drastically reduces the amount of network traffic, especially for larger outstations.
-* An **_unsolicited_** mode allows an outstation to "push" measurement data to a master as changes occur. Not only does this reduce network chatter, but possibly more importantly reduces latency.
+* An **_unsolicited_** mode allows an outstation to "push" measurement data to a master as changes occur. Not only does this reduce network chatter, but it also reduces latency. A master doesn't have to **_scan_** an outstation at a high rate to maintain a high refresh rate for an operator console.
