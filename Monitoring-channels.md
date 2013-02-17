@@ -20,7 +20,7 @@ Binding a listener is done idiomatically for each language. You may bind a state
 ```cpp
 //C++11 using a lambda
 pChannel->AddStateListener([](ChannelState state){
-  std::cout << "Channel state: " << ConvertChannelStateToString(state) << std::endl;
+  cout << "state: " << ConvertChannelStateToString(state) << endl;
 });
 ```
 
@@ -36,5 +36,5 @@ channel.addStateListener(new ChannelStateListener() {
 
 ```csharp
 // csharp using an Action lambda
-channel.AddStateListener(state => Console.WriteLine("Channel state: " + state));
+channel.AddStateListener(state => Console.WriteLine("state: " + state));
 ```
