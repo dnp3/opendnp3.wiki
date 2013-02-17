@@ -1,0 +1,17 @@
+Most of the time your communication channel is open and actively running dnp3 traffic. Sometimes, however, things sometimes go wrong with your network or configuration. The communication channel interface offers a way to monitor the state of channel. These states are represented by an enumeration:
+
+```cpp
+enum ChannelState {
+	/// offline and idle
+	CS_CLOSED = 0,	
+	///trying to open
+	CS_OPENING = 1,	
+	/// waiting to open
+	CS_WAITING = 2,	
+	/// open
+	CS_OPEN = 3,	
+	/// stopped and will never do anything again
+	CS_SHUTDOWN = 4	
+};
+```
+
