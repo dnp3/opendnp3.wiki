@@ -3,6 +3,8 @@ Table of Contents
     * [[Compared to Modbus]]
     * [[Compared to IEC61850]]
 * [[Introduction to OpenDNP3]]
+    * [[Why C++?]]
+    * [[Why no MCUs?]]
 * [[Project layout|Project-Layout]]
 * [[Prerequisites]]
     * [[Linux|Prerequisites-on-Linux]]
