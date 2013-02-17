@@ -15,7 +15,7 @@ enum ChannelState {
 };
 ```
 
-The way to do this for each language is idiomatic for each language. C++11 uses lambdas, C# uses delegates, and Java uses a callback interface.
+Binding a listener is done idiomatically for each language. C++11 uses lambdas, C# uses delegates, and Java uses a callback interface. You may bind a state listener at any time before or after a stack is added to channel. All callbacks will come from the underlying thread pool and you will always receive the current state immediately after you bind the listener. You never have to 'ask' for the current state.
 
 
 
