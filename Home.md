@@ -1,2 +1,2 @@
-###  Welcome to the opendnp3 manual
+###  Introduction to opendnp3
 
