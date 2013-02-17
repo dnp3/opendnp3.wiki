@@ -3,7 +3,7 @@ Table of Contents
     * [[Compared to Modbus]]
     * [[Compared to IEC61850]]
 * [[Introduction to opendnp3]]
-* [[Project Layout|Project-Layout]]
+* [[Project layout|Project-Layout]]
 * [[Prerequisites]]
     * [[Linux|Prerequisites-on-Linux]]
     * [[Windows|Prerequisites-on-Windows]]
