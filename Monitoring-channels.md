@@ -15,3 +15,7 @@ enum ChannelState {
 };
 ```
 
+The way to do this for each language is idiomatic for each language. C++11 uses lambdas, C# uses delegates, and Java uses a callback interface.
+
+
+
