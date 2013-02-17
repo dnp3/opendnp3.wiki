@@ -11,3 +11,4 @@ Table of Contents
 * [[Writing applications|Writing-applications]]
     * [[DNP3Manger / Thread Pool|DNP3Manager-and-the-Thread-Pool]]
     * [[Creating channels]]
+    * [[Monitoring channels]]
