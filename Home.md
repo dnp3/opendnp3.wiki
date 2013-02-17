@@ -4,3 +4,4 @@ DNP3 (IEEE-1815, latest revision 2012) is a telemetry (aka SCADA) protocol. As s
 
 ### How is DNP3 different from simple protocols like Modbus?
 
+There are a number of ways that DNP3 differs 
