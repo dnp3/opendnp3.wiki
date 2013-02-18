@@ -14,10 +14,20 @@ IChannel* pClient = manager.AddTCPClient(
 
 ```java
 //java
-Channel client = manager.addTCPClient("tcpclient", LogLevel.INFO, 5000, "127.0.0.1", 20000);
+Channel client = manager.addTCPClient(
+  "tcpclient",
+  LogLevel.INFO,
+  5000,
+  "127.0.0.1",
+  20000);
 ```
 
 ```csharp
 //C#
-IChannel client = mgr.AddTCPClient("tcpclient", LogLevel.INFO, 5000, "127.0.0.1", 20000);
+IChannel client = mgr.AddTCPClient(
+  "tcpclient",
+  LogLevel.INFO,
+  5000,
+  "127.0.0.1",
+  20000);
 ```
