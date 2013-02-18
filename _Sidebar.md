@@ -4,7 +4,7 @@ Table of Contents
     * [[Compared to IEC61850]]
 * [[Introduction to OpenDNP3]]
     * [[No MCUs?!]]
-    * [[What's this about scalability?]]
+    * [[A scalable implementation]]
 * [[Project layout|Project-Layout]]
 * [[Prerequisites]]
     * [[Linux|Prerequisites-on-Linux]]
