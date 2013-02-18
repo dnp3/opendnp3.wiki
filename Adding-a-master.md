@@ -5,7 +5,7 @@ To add a master to a communication channel you call the 'AddMaster' method on th
 ```cpp
 MasterStackConfig stackConfig; // initialized with defaults
 
-auto pMaster = pClient->AddMaster(
+auto pMaster = pChannel->AddMaster(
   "master",
   LEV_INFO, 
   level,
