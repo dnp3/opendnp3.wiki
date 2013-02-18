@@ -1,2 +1,3 @@
 **_Controls_** are a term used to refer to commands sent from a master to an outstation. DNP3 provides for a number of control types including **_Control Relay Output Blocks_** (CROB) and integer / floating point encodings for **_AnalogOutputs_** (aka setpoints).
 
+CROB is a flexible type for changing a binary state. It can be used to toggle, pulse, or create a digital waveform. Which type of CROB a device supports is device dependent and you'll have to consult your outstation's documentation to know what to send.
