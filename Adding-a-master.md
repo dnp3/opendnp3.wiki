@@ -13,3 +13,5 @@ auto pMaster = pChannel->AddMaster(
   stackConfig
 );
 ```
+
+The **_MasterStackConfig_** class provides the master with all of its configuration. It tells the master how to behave, what scans to do, what features to enable or disable on the outstation.
