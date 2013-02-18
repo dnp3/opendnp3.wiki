@@ -3,3 +3,11 @@
 CROB is a flexible type for changing a binary state. It can be used to toggle, pulse, or create a digital waveform. Which type of CROB a device supports is device dependent and you'll have to consult your outstation's documentation to know what to send.
 
 AnalogOutputs (aka set-points) represent a discrete integer or continuous floating point output. This could represent the tap position of a transformer, a floating point voltage target, or an integer operating mode enumeration. What set-points do varies widely from device to device.
+
+Independent of the control type you are requesting, is the mode of operation. DNP3 provdes 3 modes of operation:
+
+* SelectBeforeOperate (SBO) - In this mode, the master sends two separate requests to the outstation with a SELECT function code followed by an OPERATE function code and **identical** data payloads. The outstation responds to each request. The master waits for the select response before operating. This is a safety precaution to avoid erroneous operations. It is somewhat antiquated over today's IP networks, but is still quite common in production.
+
+* DirectOperate (DO) - In this mode, the master sends a single DIRECT_OPERATE request to the outstation and the control is performed immediately. The outstation responds to the request with a status enumeration.
+
+* DirectOperateNoAck (DO no ack) - In this mode, the master sends a single DIRECT_OPERATE_NO_ACK request to the outstation and the control is performed immediately. The outstation does not acknowledge the request and silently performs it or fails it. **This mode of operation is not yet supported by OpenDNP3** as it is uncommon in the field. Support will be provided a subsequent release.
