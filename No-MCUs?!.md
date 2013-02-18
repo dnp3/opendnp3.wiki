@@ -1,0 +1,1 @@
+Microcontrollers were not a target during the early development of OpenDNP3. The library was originally developed specific purpose in 2006 to target this [embedded Linux plaform](http://www.embeddedarm.com/products/board-detail.php?product=TS-7250).
