@@ -1,6 +1,6 @@
 A **_master_** in OpenDNP3 is a component that communicates with a single outstation via a communication channel. You may see this term used in other places to refer to a collection of such components communicating with multiple outstations. When more than one master is bound to a single communication channel, it is called a **_multidrop_** configuration. This refers to the way in which an RS-485 serial network is chained from device to device. OpenDNP3 will let you add multiple masters / outstations to any communication channel, regardless of he underlying transport. You could even bind a master to a TCP server and reverse the normal connection direction. OpenDNP3 doesn't care.
 
-To add a master to a communication channel you call the 'AddMaster' method on the channel interface.
+To add a master to a communication channel you call the 'AddMaster' method on the channel interfachttps://github.com/jadamcraine.
 
 ```cpp
 // C++
@@ -14,7 +14,7 @@ IMaster* pMaster = pChannel->AddMaster(
 );
 ```
 
-Just the same as when we created a channel, we provide a string ID for the logger and a log level. The **_MasterStackConfig_** class provides the master with all of its configuration. It tells the master how to behave, what scans to do, and what features to enable or disable on the outstation. A description of what each parameter does is provided in the code documentation for the class.
+Just the same as when we created a channel, we provide a string ID for the logger and a log level. The **_MasterStackConfig_** class provides the master with all of its configuration. It tells the master how to behave, what scans to do, and what features to enable or disable on the outstation. A description of what each parameter does is provided in the code documentation for the class. The method returns an interface that represents the master. It contains sub-interfaces for doing things like issuing controls.
 
 By now you've probably noticed that I haven't described what the _PrintingDataObserver::Inst()_ call is all about. This parameter is the call back interface that the application must provide to receive measurements as they are received from the outstation. The singleton above simply prints all measurements receive to the console. The instance provided by your application will do something more interesting by implementing the **_IDataObserver_** interface.
 
