@@ -5,7 +5,7 @@ To add a master to a communication channel you call the 'AddMaster' method on th
 ```cpp
 MasterStackConfig stackConfig; // initialized with defaults
 
-auto pMaster = pChannel->AddMaster(
+IMaster* pMaster = pChannel->AddMaster(
   "master",
   LEV_INFO,
   PrintingDataObserver::Inst(),
