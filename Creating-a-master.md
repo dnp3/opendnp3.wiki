@@ -32,3 +32,5 @@ public interface DataObserver {
 ```
 
 The master will call start() prior to any calls to update(X) and will call end() last. The master does this for each application layer **_fragment_** containing measurement data received from the outstation, allowing you to individually handle them. If the master does an **_integrity poll_** and receives a 4 fragment response, the data observer will be called 4 times with a complete start()/update(X)/end() cycle.
+
+It is important to remember that while the master is calling you back with measurement updates, it can't do any other work like react to control requests. It's OK to do a little work like translating the data types, etc during the callbacks, but it's best to offload any blocking I/O like writing to a database to another thread.
