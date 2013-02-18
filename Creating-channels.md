@@ -4,7 +4,12 @@ The manager that you created previously is now ready to have some channels bound
 
 ```c++
 //C++11
-IChannel* pClient = manager.AddTCPClient("tcpclient", LEV_INFO, 5000, "127.0.0.1", 20000);
+IChannel* pClient = manager.AddTCPClient(
+  "tcpclient",
+  LEV_INFO,
+  5000,
+  "127.0.0.1",
+  20000);
 ```
 
 ```java
