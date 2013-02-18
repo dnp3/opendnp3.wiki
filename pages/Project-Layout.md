@@ -12,7 +12,10 @@
   /bindings              // classes with native methods and adapter code
   /example               // java master / outstation examples
 /clr                     // Microsoft .NET wrappers
-
+  /DNP3CLRInterface      // pure C# interfaces
+  /DNP3CLRAdapter        // C++ CLR adapter code
+  /DNP3CLRMasterDemo     // example master application in C#
+  /DNP3CLROutstationDemo // example outstation application in C#
 ```
 
 ### Minor directories:
