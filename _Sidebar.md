@@ -19,3 +19,4 @@ Table of Contents
     * [[Creating channels]]
     * [[Monitoring channels]]
     * [[Creating a master]]
+        * [[Making control requests]]
