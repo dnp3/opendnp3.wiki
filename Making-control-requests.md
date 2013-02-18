@@ -30,3 +30,4 @@ public interface CommandProcessor {
     ListenableFuture<CommandStatus> directOperate(AnalogOutputDouble64 command, long index);
 
 }
+```
