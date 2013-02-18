@@ -1,1 +1,15 @@
 A **_master_** in OpenDNP3 is a component that communicates with a single outstation via a communication channel. You may see this term used in other places to refer to a collection of such components communicating with multiple outstations. When more than one master is bound to a single communication channel, it is called a **_multidrop_** configuration. This refers to the way in which an RS-485 serial network is chained from device to device. OpenDNP3 will let you add multiple masters / outstations to any communication channel, regardless of he underlying transport. You could even bind a master to a TCP server and reverse the normal connection direction. OpenDNP3 doesn't care.
+
+To add a master to a communication channel you call the 'AddMaster' method on the channel interface.
+
+```cpp
+MasterStackConfig stackConfig; // initialized with defaults
+
+auto pMaster = pClient->AddMaster(
+  "master",
+  LEV_INFO, 
+  level,
+  PrintingDataObserver::Inst(),
+  stackConfig
+);
+```
