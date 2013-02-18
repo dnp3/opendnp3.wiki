@@ -1,0 +1,1 @@
+A **_master_** in OpenDNP3 is a component that communicates with a single outstation via a communication channel. You may see this term used in other places to refer to a collection of such components communicating with multiple outstations, but do not be confused.
