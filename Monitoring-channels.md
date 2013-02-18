@@ -4,7 +4,7 @@ Most of the time your communication channel is open and actively running dnp3 tr
 enum ChannelState {
 	/// offline and idle
 	CS_CLOSED = 0,	
-	///trying to open
+	/// trying to open
 	CS_OPENING = 1,	
 	/// waiting to open
 	CS_WAITING = 2,	
