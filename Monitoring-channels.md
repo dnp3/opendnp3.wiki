@@ -29,7 +29,7 @@ pChannel->AddStateListener([](ChannelState state){
 channel.addStateListener(new ChannelStateListener() {
   @Override
   public void onStateChange(ChannelState state) {
-    System.out.println("Client state: " + state);
+    System.out.println("state: " + state);
   }
 });
 ```
