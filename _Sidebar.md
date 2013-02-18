@@ -18,3 +18,4 @@ Table of Contents
     * [[DNP3Manger / Thread Pool|DNP3Manager-and-the-Thread-Pool]]
     * [[Creating channels]]
     * [[Monitoring channels]]
+    * [[Adding a master]]
