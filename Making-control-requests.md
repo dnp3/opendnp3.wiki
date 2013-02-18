@@ -33,3 +33,5 @@ var future = master.GetCommandProcessor().SelectAndOperate(crob);
 CommandStatus result = future.Await();                
 Console.WriteLine("Result: " + result);
 ```
+
+Check out the master demo for your language to see the idiomatic way to issue a control request.
