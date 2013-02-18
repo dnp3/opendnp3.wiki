@@ -12,4 +12,21 @@ Independent of the control type you are requesting, is the mode of operation. DN
 
 * DirectOperateNoAck (DO no ack) - In this mode, the master sends a single DIRECT_OPERATE_NO_ACK request to the outstation and the control is performed immediately. The outstation does not acknowledge the request and silently performs it or fails it. **This mode of operation is not yet supported by OpenDNP3** as it is uncommon in the field. Support will be provided in a subsequent release.
 
-Application code can **_issue_** a control request using the **_ICommandAccepter_** interface provide by the IMaster interface.
+Application code can **_issue_** a control request using the **_ICommandProcessor_** interface provide by the IMaster interface.
+
+```Java
+// Java
+public interface CommandProcessor {   
+
+    ListenableFuture<CommandStatus> selectAndOperate(ControlRelayOutputBlock command, long index);    
+    ListenableFuture<CommandStatus> selectAndOperate(AnalogOutputInt32 command, long index);    
+    ListenableFuture<CommandStatus> selectAndOperate(AnalogOutputInt16 command, long index);
+    ListenableFuture<CommandStatus> selectAndOperate(AnalogOutputFloat32 command, long index);
+    ListenableFuture<CommandStatus> selectAndOperate(AnalogOutputDouble64 command, long index);
+    ListenableFuture<CommandStatus> directOperate(ControlRelayOutputBlock command, long index);
+    ListenableFuture<CommandStatus> directOperate(AnalogOutputInt32 command, long index);
+    ListenableFuture<CommandStatus> directOperate(AnalogOutputInt16 command, long index);
+    ListenableFuture<CommandStatus> directOperate(AnalogOutputFloat32 command, long index);
+    ListenableFuture<CommandStatus> directOperate(AnalogOutputDouble64 command, long index);
+
+}
