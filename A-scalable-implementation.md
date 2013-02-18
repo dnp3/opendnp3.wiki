@@ -1,0 +1,1 @@
+OpenDNP3 is borrows from the design patterns used in modern web servers.
