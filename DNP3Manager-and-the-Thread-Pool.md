@@ -38,11 +38,11 @@ using DNP3.Interface;
 
 class Main 
 {
-        static void Main(string[] args)
-        {
-            var manager = DNP3ManagerFactory.CreateManager(
-              Environment.ProcessorCount
-            );
-        }
+  static void Main(string[] args)
+  {
+    var manager = DNP3ManagerFactory.CreateManager(
+      Environment.ProcessorCount
+    );
+  }
 }
 ```
