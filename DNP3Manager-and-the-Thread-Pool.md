@@ -23,7 +23,9 @@ public class Main
 
     public static void main(String[] args)
     {
-       DNP3Manager manager = DNP3ManagerFactory.createManager(Runtime.getRuntime().availableProcessors());
+       DNP3Manager manager = DNP3ManagerFactory.createManager(
+         Runtime.getRuntime().availableProcessors()
+       );
        manager.shutdown();
     }
 }
@@ -38,7 +40,9 @@ class Main
 {
         static void Main(string[] args)
         {
-            var manager = DNP3ManagerFactory.CreateManager(Environment.ProcessorCount);
+            var manager = DNP3ManagerFactory.CreateManager(
+              Environment.ProcessorCount
+            );
         }
 }
 ```
