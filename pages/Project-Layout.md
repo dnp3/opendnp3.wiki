@@ -6,7 +6,7 @@
   /src/opendnp3          // private part of the core library and implementation
   /tests                 // tests of the core library
   /demos                 // simple master and outstation example projects
-/java                    // root for Java bindings
+/java                    // root for Java bindings and Maven pom.xml
   /cpp                   // where JNI bindings and adapters live
   /api                   // java-doced api in pure java
   /bindings              // classes with native methods and adapter code
