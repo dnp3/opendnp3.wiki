@@ -3,6 +3,7 @@ A **_master_** in OpenDNP3 is a component that communicates with a single outsta
 To add a master to a communication channel you call the 'AddMaster' method on the channel interface.
 
 ```cpp
+// C++
 MasterStackConfig stackConfig; // initialized with defaults
 
 IMaster* pMaster = pChannel->AddMaster(
