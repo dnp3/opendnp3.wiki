@@ -14,7 +14,7 @@ Independent of the control type you are requesting, is the mode of operation. DN
 
 Application code can **_issue_** a control request using the **_ICommandProcessor_** interface provide by the IMaster interface.
 
-```Java
+```java
 // Java
 public interface CommandProcessor {   
 
