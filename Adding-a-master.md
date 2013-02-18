@@ -7,11 +7,10 @@ MasterStackConfig stackConfig; // initialized with defaults
 
 auto pMaster = pChannel->AddMaster(
   "master",
-  LEV_INFO, 
-  level,
+  LEV_INFO,
   PrintingDataObserver::Inst(),
   stackConfig
 );
 ```
 
-The **_MasterStackConfig_** class provides the master with all of its configuration. It tells the master how to behave, what scans to do, what features to enable or disable on the outstation.
+Just the same as when we created a channel, we provide a string ID for the logger and a log level. The **_MasterStackConfig_** class provides the master with all of its configuration. It tells the master how to behave, what scans to do, what features to enable or disable on the outstation. The other paramter
