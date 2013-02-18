@@ -31,4 +31,4 @@ public interface DataObserver {
 }
 ```
 
-The master will call start() prior to any calls to update(X) and will call end() last. The master does this for each application layer **_fragment_** containing measurement data received from the outstation, allowing you to individually handle them
+The master will call start() prior to any calls to update(X) and will call end() last. The master does this for each application layer **_fragment_** containing measurement data received from the outstation, allowing you to individually handle them. 
