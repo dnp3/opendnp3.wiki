@@ -1,1 +1,1 @@
-OpenDNP3 is borrows from the design patterns used in modern web servers.
+Many implementations of the protocol use a process (aka thread) per connection to when connecting a master to many outstations. This type of architecture doesn't scale well. OpenDNP3 borrows a design pattern used in today's modern web servers, a purely **_asynchronous_** programming model based on a **_thread pool_**.
