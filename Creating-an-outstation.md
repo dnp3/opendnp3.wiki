@@ -12,3 +12,7 @@ IOutstation* pOutstation = pChannel->AddOutstation(
   stackConfig
 );
 ```
+
+Just the same as when we created a channel, we provide a string ID for the logger and a log level. The SlaveStackConfig class provides the outstation with all of its configuration. It tells the outstation how to behave, how to respond to requests, and what features to enable or disable. A description of what each parameter does is provided in the code documentation for the class. The method returns an interface that represents the outstation. It contains sub-interfaces for doing things like loading measurements.
+
+By now you've probably noticed that I haven't described what the _SuccessCommandHandler::Inst()_ call is all about. This parameter is the call back interface that the application must provide to handle control requests from a master. The singleton above simply silently acknowledges all requests. The instance provided by your application will do something more interesting by implementing the **_ICommandHandler_** interface.
