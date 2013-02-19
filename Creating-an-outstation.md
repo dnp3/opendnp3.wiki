@@ -1,1 +1,1 @@
-An outstation is a component that communicates with one or more masters via a communication channel. It takes *__measurements__* and then sends them to a master upon request (solicited) or on its own accord (unsolicited).
+An outstation is a component that communicates with one or more masters via a communication channel. It makes *__measurements__* of the physical world and then sends them to a master upon request (solicited) or on its own accord (unsolicited). Occasionally a master requests that it do something by sending it a *__control__*.
