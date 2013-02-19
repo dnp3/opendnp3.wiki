@@ -5,6 +5,8 @@ Measurement loading also uses **_IDataObserver_**, but in the opposite direction
 IDataObserver* pDataObserver = pOutstation->GetDataObserver();
 ```
 
+The IDataObserver interface is **_transactional_**. You must call Start() followed by 0 or more calls to Update(x) followed by a call to End(). The outstation will see this data as a batch, and so long as it can put all the measurement data into one fragment, the measurements will be reported to the master as a batch.
+
 ```cpp
 Transaction t(pDataObserver); //automatically calls Start()/End()
 pDataObserver->Update(Counter(3), 0);
