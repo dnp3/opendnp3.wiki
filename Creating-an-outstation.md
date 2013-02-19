@@ -21,8 +21,8 @@ By now you've probably noticed that I haven't described what the _SuccessCommand
 // Java
 public interface CommandHandler {
    
-    CommandStatus select(ControlRelayOutputBlock command, long index, byte sequence);
-    CommandStatus select(AnalogOutputInt32 command, long index, byte sequence);
+    CommandStatus select(ControlRelayOutputBlock command, long index);
+    CommandStatus select(AnalogOutputInt32 command, long index);
 
     // .. more signatures follow
 }
@@ -30,5 +30,5 @@ public interface CommandHandler {
 
 The interface has a method signature for each mode of operation and control type pair. This allows you to individually decide how and what to support in your outstation. It may seem like a lot of work, but just remember that the 4 AnalogOutput types all refer to the **same output**, just with a different variation from the master.
 
-### Why expose the application sequence #?
-You may have noticed that the select / operate signatures expose the application sequence number.  This is exposed to the application because DNP3 has some rather annoying restrictions on how outstations must process SelectBeforeOperate control sequences. One requirement is that an OPERATE should only be allowed if it precisely follows a valid SELECT. This is exposed to the user because some outstations may actually want to do some work in response to a select like warm something up in case a valid operate follows. A documentation section will be written in short order that describes the helper classes available to you for implementing standards conformant SBO implementation.
+### Why expose the select calls at all #?
+You may have noticed that the select signatures are exposed.  The outstation stack needs to know what indices you will handle if a valid SBO sequence occurs when it receives the SELECT request. You shouldn't perform the control in this callback, just return CS_SUCCESS if you support and operate on that index. In rare cases, some outstations might prepare to do a control, i.e. if something needs to be warmed up just in case a valid operate follows the select.
