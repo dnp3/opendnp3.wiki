@@ -23,4 +23,4 @@ Table of Contents
         * [[Making control requests]]
     * [[Creating an outstation]]
         * [[Loading measurements]]
-    * [[Monitoring  masters / outstations]]
+    * [[Monitoring communication health]]
