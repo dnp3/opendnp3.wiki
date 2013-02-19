@@ -14,7 +14,7 @@ This interface has a method signature for every control and operating mode pair.
 
 ```csharp
 // C#
-var crob = new ControlRelayOutputBlock(ControlCode.CC_PULSE, 1, 100, 100), index);
+var crob = new ControlRelayOutputBlock(ControlCode.PULSE, 1, 100, 100), index);
 var future = master.GetCommandProcessor().SelectAndOperate(crob);
 CommandStatus result = future.Await();                
 Console.WriteLine("Result: " + result);
