@@ -28,4 +28,4 @@ public interface CommandHandler {
 }
 ```
 
-The interface has a method signature
+The interface has a method signature for each mode of operation and control type pair. This allows you to individually decide how and what to support in your outstation. It may seem like a lot of work, but just remember that the 4 AnalogOutput types all refer to the **same output**, just with a different variation from the master.
