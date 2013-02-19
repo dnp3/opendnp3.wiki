@@ -10,6 +10,7 @@ The IDataObserver interface is **_transactional_**. You must call Start() follow
 In C++ you can use the Transaction helper class. For the design pattern fans among you, this pattern is called the Resource Acquisition Is Initialization ([[RAII | http://en.wikipedia.org/wiki/Resource_Acquisition_Is_Initialization]]). This is a common pattern for writing exception safe code.
 
 ```cpp
+// C++
 {
 Transaction t(pDataObserver); //automatically calls Start() on contruction
 pDataObserver->Update(Counter(3), 0); //default time and quality
@@ -20,6 +21,7 @@ pDataObserver->Update(Counter(3), 0); //default time and quality
 Java and C# don't have deterministic destructors, but they do have finally blocks:
 
 ```C#
+// C#
 publisher.Start();
 try {
   publisher.Update(new Analog(value, 1, DateTime.Now), 0);
