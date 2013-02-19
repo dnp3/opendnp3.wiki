@@ -16,7 +16,7 @@ Just call **_AddStateListener_** on your master or outstation interface. Binding
 ```cpp
 // C++11 using a lambda
 pStack->AddStateListener([](StackState state){
-  std::cout << "stack state: " << ConvertStackStateToString(state) << std::endl;
+  cout << "stack state: " << ConvertStackStateToString(state) << endl;
 });
 ```
 
