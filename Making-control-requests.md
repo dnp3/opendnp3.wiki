@@ -1,4 +1,4 @@
-Application code can **_issue_** a control request using the **_CommandProcessor_** interface provide by the Master interface. You can learn about the different control types and operation modes [[Control types and modes| here]].
+Application code can **_issue_** a control request using the **_CommandProcessor_** interface provide by the Master interface. You can learn about the different control types and operation modes [[here | Control types and modes]].
 
 ```java
 // Java
