@@ -20,3 +20,4 @@ Table of Contents
     * [[Monitoring channels]]
     * [[Creating a master]]
         * [[Making control requests]]
+    * [[Creating an outstation]]
