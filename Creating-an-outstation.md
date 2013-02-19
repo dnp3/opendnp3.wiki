@@ -27,3 +27,5 @@ public interface CommandHandler {
     // .. more signatures follow
 }
 ```
+
+The interface has a method signature
