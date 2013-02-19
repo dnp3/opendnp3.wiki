@@ -22,3 +22,4 @@ Table of Contents
     * [[Creating a master]]
         * [[Making control requests]]
     * [[Creating an outstation]]
+        * [[Loading measurements]]
