@@ -31,3 +31,4 @@ public interface CommandHandler {
 The interface has a method signature for each mode of operation and control type pair. This allows you to individually decide how and what to support in your outstation. It may seem like a lot of work, but just remember that the 4 AnalogOutput types all refer to the **same output**, just with a different variation from the master.
 
 ### Why expose the application sequence #?
+You may have noticed that the select / operate signatures expose the application sequence number.  This is exposed to the application because DNP3 has some rather annoying restrictions on how outstations must process SelectBeforeOperate control sequences. One requirement is that an OPERATE should only be allowed if it precisely follows a valid SELECT. This is exposed to the user because some outstations may actually want to do some work in response to a select like warm something up in case a valid operate follows.
