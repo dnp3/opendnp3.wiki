@@ -28,3 +28,5 @@ finally {
   publisher.End();
 }
 ```
+
+The DataObserver isn't going to throw and exception on you unless you try to load measurements that weren't configured in the outstation database.
