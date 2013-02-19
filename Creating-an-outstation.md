@@ -2,3 +2,13 @@ An outstation is a component that communicates with one or more masters via a co
 
 To add a master to a communication channel you call the _AddOutstation_ method on the channel interface:
 
+```cpp
+SlaveStackConfig stackConfig;
+
+IOutstation* pOutstation = pChannel->AddOutstation(
+  "outstation", 
+  LEV_INFO, 
+  SuccessCommandHandler::Inst(),
+  stackConfig
+);
+```
