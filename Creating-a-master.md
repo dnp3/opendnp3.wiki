@@ -7,10 +7,10 @@ To add a master to a communication channel you call the _AddMaster_ method on th
 MasterStackConfig stackConfig; // initialized with defaults
 
 IMaster* pMaster = pChannel->AddMaster(
-  "master",
-  LEV_INFO,
-  PrintingDataObserver::Inst(),
-  stackConfig
+  "master",                     // stack name
+  LEV_INFO,                     // log filter level
+  PrintingDataObserver::Inst(), // callback for data processing
+  stackConfig                   // stack configuration
 );
 ```
 
