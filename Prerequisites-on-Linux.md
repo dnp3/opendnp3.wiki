@@ -6,7 +6,8 @@ The reason the compiler support required is so cutting edge is because of C++11.
 ```
 $ sudo apt-get install g++-4.7
 ```
-**Fedora18**\n
+**Fedora18**
+
 Use the package manager to check or install gcc and gcc-c++ or:-
 ```
 $ sudo yum install gcc gcc-c++
