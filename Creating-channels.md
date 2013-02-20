@@ -5,11 +5,11 @@ The manager that you created previously is now ready to have some channels bound
 ```c++
 //C++11
 IChannel* pClient = manager.AddTCPClient(
-  "tcpclient",
-  LEV_INFO,
-  5000,
-  "127.0.0.1",
-  20000);
+  "tcpclient", //name used in log messages
+  LEV_INFO,    //lowest log level of messages
+  5000,        //connection retry interval mS
+  "127.0.0.1", //ip address of remote outstation
+  20000);      //port remote outstation is listening on
 ```
 
 ```java
