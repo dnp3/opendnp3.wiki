@@ -30,6 +30,11 @@ Most linux distros have packages for at least 1.50.0.
 ```
 $ sudo apt-get install liboost-1.50-all-dev
 ```
+**Fedora18**  
+Use the package manager to install boost, or:-
+```
+$ sudo yum install boost
+```
 
 If you want to install the latest and greatest you need to build from source but its pretty easy:
 
