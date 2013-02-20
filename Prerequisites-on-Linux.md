@@ -20,7 +20,11 @@ Most developers already have this installed, but here are some platform specific
 ```
 $ sudo apt-get install autoconf libtool
 ```
-
+**Fedora18**  
+Use the package manager to check or install autoconf libtool and automake or:-
+```
+$ sudo yum install autoconf libtool automake
+```
 ## Boost
 Most linux distros have packages for at least 1.50.0.
 ```
