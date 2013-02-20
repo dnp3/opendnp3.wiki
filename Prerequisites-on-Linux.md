@@ -21,9 +21,9 @@ Most developers already have this installed, but here are some platform specific
 $ sudo apt-get install autoconf libtool
 ```
 **Fedora18**  
-Use the package manager to install autoconf, libtool and automake, or:-
+Use the package manager to install autoconf, m4, libtool and automake, or:-
 ```
-$ sudo yum install autoconf libtool automake
+$ sudo yum install autoconf m4 libtool automake
 ```
 ## Boost
 Most linux distros have packages for at least 1.50.0.
