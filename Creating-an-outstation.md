@@ -6,10 +6,10 @@ To add a master to a communication channel you call the _AddOutstation_ method o
 SlaveStackConfig stackConfig;
 
 IOutstation* pOutstation = pChannel->AddOutstation(
-  "outstation", 
-  LEV_INFO, 
-  SuccessCommandHandler::Inst(),
-  stackConfig
+  "outstation",                  // stack name
+  LEV_INFO,                      // log filter level
+  SuccessCommandHandler::Inst(), // see below
+  stackConfig                    // stack configuration
 );
 ```
 
