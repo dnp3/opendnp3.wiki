@@ -11,7 +11,7 @@ Use the package manager to check or install gcc and gcc-c++ or:-
 ```
 $ sudo yum install gcc gcc-c++
 ```
-Will install the compilers or indicate that they are already installed.
+Will install or update the compilers or indicate that they are already installed and latest version.
 ## GNU autotools
 
 Most developers already have this installed, but here are some platform specific hints.
