@@ -9,7 +9,7 @@ MasterStackConfig stackConfig;  // initialized with defaults
 IMaster* pMaster = pChannel->AddMaster(
   "master",                     // stack name
   LEV_INFO,                     // log filter level
-  PrintingDataObserver::Inst(), // callback for data processing
+  PrintingDataObserver::Inst(), // see below
   stackConfig                   // stack configuration
 );
 ```
