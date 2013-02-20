@@ -4,7 +4,7 @@ To add a master to a communication channel you call the _AddMaster_ method on th
 
 ```cpp
 // C++
-MasterStackConfig stackConfig; // initialized with defaults
+MasterStackConfig stackConfig;  // initialized with defaults
 
 IMaster* pMaster = pChannel->AddMaster(
   "master",                     // stack name
