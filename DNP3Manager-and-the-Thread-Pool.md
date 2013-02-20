@@ -10,6 +10,7 @@ using namespace opendnp3;
 int main(int argc, char* argv[])
 {
   DNP3Manager manager(std::thread::hardware_concurrency());
+  //...hardware_concurrency() returns a hint at the number of hardware thread contexts
 }
 ```
 
