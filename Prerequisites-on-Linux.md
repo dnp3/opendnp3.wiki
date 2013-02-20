@@ -6,6 +6,12 @@ The reason the compiler support required is so cutting edge is because of C++11.
 ```
 $ sudo apt-get install g++-4.7
 ```
+**Fedora18**
+Use the package manager to check or install gcc and gcc-c++ or:-
+```
+$ sudo yum install gcc gcc-c++
+```
+Will install the compilers or indicate that they are already installed.
 
 ## GNU autotools
 
@@ -33,3 +39,4 @@ $ sudo ./b2 install --prefix=user --with-system --with-test
 ```
 
 If you just want to go ahead and install ALL of boost in case you want it for something else in the future just leave off the '--with-' statements. The prefix given may vary for another Linux disto.
+
