@@ -12,6 +12,8 @@ Table of Contents
     * [[Windows|Prerequisites-on-Windows]]
 * [[Building on Linux|Building-on-Linux]]
 * [[Building on Windows|Building-on-Windows]]
+* [[Embedded systems]]
+    * [[Optimizing for size]]
 * [[Java|Java-support]]
     * [[Deploying the .so on Linux]]
     * [[Deploying the .dll on Windows]]
