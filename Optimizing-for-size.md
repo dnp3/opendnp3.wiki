@@ -2,6 +2,8 @@ OpenDNP3 has a few bells and whistles that allow you optimize your binary for si
 
 * --enable-opendnp3nomaster - Strips out the master from Makefile.am for embedded systems that only need the outstation. This configure option defines the directive OPENDNP3_NO_MASTER which strips out references to the master from the channel interface.
 
+* --enable-opendnp3noserial - Strips out serial port support from Makefile.am for embedded systems that only need IP connectivity. This configure options defines the direction OPENDNP3_NO_SERIAL which strips out references to serial class from the DNP3Manager class.
+
 * -DOPEN_DNP3_SUPPRESS_LOG_LOCATION - For debugging purposes, file and line number location gets compiled into the library as string literals. This can be stripped out with this directive.
 
 * -DOPEN_DNP3_SUPPRESS_LOG_LOCATION - For debugging purposes, normally descriptive exception messages get compiled into the library as string literals. This can be stripped out with this directive.
