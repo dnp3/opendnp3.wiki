@@ -1,4 +1,4 @@
-OpenDNP3 has lots of bells and whistles that allow you optimize your binary for size on embedded systems. Here's a summary of options that you can feed to the configure script:
+OpenDNP3 has a few bells and whistles that allow you optimize your binary for size on embedded systems. Here's a summary of options that you can feed to the configure script:
 
 * --enable-opendnp3nomaster - Strips out the master from Makefile.am for embedded systems that only need the outstation. This configure option defines the directive OPENDNP3_NO_MASTER
 
