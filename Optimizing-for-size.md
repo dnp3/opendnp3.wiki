@@ -1,0 +1,14 @@
+OpenDNP3 has lots of bells and whistles that allow you optimize your binary for size on embedded systems. Here's a summary of options that you can feed to the configure script:
+
+* --enable-opendnp3nomaster - Strips out the master from Makefile.am for embedded systems that only need the outstation. This configure option defines the directive OPENDNP3_NO_MASTER
+
+* -DOPEN_DNP3_SUPPRESS_LOG_LOCATION - For debugging purposes, file and line number location gets compiled into the library as string literals. This can be stripped out with this directive.
+
+* -DOPEN_DNP3_SUPPRESS_LOG_LOCATION - For debugging purposes, normally descriptive exception messages get compiled into the library as string literals. This can be stripped out with this directive.
+
+* -DOPENDNP3_LIMIT_VISIBILITY - Marks internal classes / functions as such. This allows the compiler to reduce the size of the symbol table and results in faster load times as well.
+
+Feeding all of these options to configure and optimizing for size would look like:
+```
+$ ./configure --enable-opendnp3nomaster "CXXFLAGS=-Os -DOPENDNP3_SUPPRESS_LOG_LOCATION -DOPENDNP3_SUPPRESS_EXCEPTION_DESCRIPTION -DOPENDNP3_LIMIT_VISIBILITY"
+```
