@@ -12,5 +12,12 @@ OpenDNP3 has a few bells and whistles that allow you optimize your binary for si
 
 Feeding all of these options to configure and optimizing for size would look like:
 ```
-$ ./configure --enable-opendnp3nomaster "CXXFLAGS=-Os -DOPENDNP3_SUPPRESS_LOG_LOCATION -DOPENDNP3_SUPPRESS_EXCEPTION_DESCRIPTION -DOPENDNP3_LIMIT_VISIBILITY"
+$ ./configure --enable-opendnp3nomaster --enable-opendnp3noserial "CXXFLAGS=-Os -DOPENDNP3_SUPPRESS_LOG_LOCATION -DOPENDNP3_SUPPRESS_EXCEPTION_DESCRIPTION -DOPENDNP3_LIMIT_VISIBILITY"
 ```
+
+When you go to install your library don't forget to strip it to further reduce the size:
+```
+$sudo make install-strip
+```
+
+As of 02/22/13 this process above produced a x86 library size of **XX** with G++4.7
