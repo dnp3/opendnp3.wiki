@@ -14,6 +14,7 @@ Table of Contents
 * [[Building on Windows|Building-on-Windows]]
 * [[Embedded systems]]
     * [[Optimizing for size]]
+    * [[Memory usage]]
 * [[Java|Java-support]]
     * [[Deploying the .so on Linux]]
     * [[Deploying the .dll on Windows]]
