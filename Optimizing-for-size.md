@@ -1,6 +1,6 @@
 OpenDNP3 has a few bells and whistles that allow you optimize your binary for size on embedded systems. Here's a summary of options that you can feed to the configure script:
 
-* --enable-opendnp3nomaster - Strips out the master from Makefile.am for embedded systems that only need the outstation. This configure option defines the directive OPENDNP3_NO_MASTER which strips out references to master from the channel interface.
+* --enable-opendnp3nomaster - Strips out the master from Makefile.am for embedded systems that only need the outstation. This configure option defines the directive OPENDNP3_NO_MASTER which strips out references to the master from the channel interface.
 
 * -DOPEN_DNP3_SUPPRESS_LOG_LOCATION - For debugging purposes, file and line number location gets compiled into the library as string literals. This can be stripped out with this directive.
 
