@@ -17,7 +17,7 @@ $ ./configure --enable-opendnp3nomaster --enable-opendnp3noserial "CXXFLAGS=-Os 
 
 When you go to install your library don't forget to strip it to further reduce the size:
 ```
-$sudo make install-strip
+$ sudo make install-strip
 ```
 
 As of 02/22/13 this process produced the following x86 library size with G++4.7:
