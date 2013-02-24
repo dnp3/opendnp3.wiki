@@ -8,7 +8,7 @@ OpenDNP3 has a few bells and whistles that allow you optimize your binary for si
 
 * **-DOPEN_DNP3_SUPPRESS_LOG_LOCATION** - For debugging purposes, file and line number location gets compiled into the library as string literals. This can be stripped out with this directive.
 
-* **-DOPEN_DNP3_SUPPRESS_EXCEPTION_DESCRIPTION** - For debugging purposes, normally descriptive exception messages get compiled into the library as string literals. This can be stripped out with this directive.
+* **-DOPENDNP3_STRIP_LOG_MESSAGES** - Strips out log messages, associated ToString functions and exception descriptions.
 
 * **-DOPENDNP3_LIMIT_VISIBILITY** - Marks internal classes / functions as such. This allows the compiler to reduce the size of the symbol table and results in faster load times as well. This option is not set by default, because the test suite needs access to internal classes.
 
