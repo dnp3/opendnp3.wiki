@@ -2,8 +2,6 @@ OpenDNP3 has a few bells and whistles that allow you optimize your binary for si
 
 * **--enable-opendnp3nomaster** - Strips out the master from Makefile.am for embedded systems that only need the outstation. This configure option defines the directive OPENDNP3_NO_MASTER which strips out references to the master from the channel interface.
 
-* **--enable-opendnp3nomocks** - Strips out the master from Makefile.am for embedded systems that only need the outstation. This configure option defines the directive OPENDNP3_NO_MASTER which strips out references to the master from the channel interface.
-
 * **--enable-opendnp3noserial** - Strips out serial port support from Makefile.am for embedded systems that only need IP connectivity. This configure option defines the direction OPENDNP3_NO_SERIAL which strips out references to serial class from the DNP3Manager class.
 
 * **--enable-opendnp3nomocks** - OpenDNP3 contains a few interface reference implementations shared by demos and tests. This configure options strips these out. 
