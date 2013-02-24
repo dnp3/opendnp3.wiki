@@ -25,5 +25,5 @@ $ sudo make install-strip
 As of 02/23/13 this process produced the following x86 library size with G++4.7:
 
 ```
-769716 Feb 23 19:56 /usr/lib/libopendnp3.so.1.0.1
+757416 Feb 23 19:56 /usr/lib/libopendnp3.so.1.0.1
 ```
