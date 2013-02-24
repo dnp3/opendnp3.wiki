@@ -2,7 +2,11 @@ OpenDNP3 has a few bells and whistles that allow you optimize your binary for si
 
 * **--enable-opendnp3nomaster** - Strips out the master from Makefile.am for embedded systems that only need the outstation. This configure option defines the directive OPENDNP3_NO_MASTER which strips out references to the master from the channel interface.
 
-* **--enable-opendnp3noserial** - Strips out serial port support from Makefile.am for embedded systems that only need IP connectivity. This configure options defines the direction OPENDNP3_NO_SERIAL which strips out references to serial class from the DNP3Manager class.
+* **--enable-opendnp3nomocks** - Strips out the master from Makefile.am for embedded systems that only need the outstation. This configure option defines the directive OPENDNP3_NO_MASTER which strips out references to the master from the channel interface.
+
+* **--enable-opendnp3noserial** - Strips out serial port support from Makefile.am for embedded systems that only need IP connectivity. This configure option defines the direction OPENDNP3_NO_SERIAL which strips out references to serial class from the DNP3Manager class.
+
+* **--enable-opendnp3nomocks** - OpenDNP3 contains a few interface reference implementations shared by demos and tests. This configure options strips these out. 
 
 * **-DOPEN_DNP3_SUPPRESS_LOG_LOCATION** - For debugging purposes, file and line number location gets compiled into the library as string literals. This can be stripped out with this directive.
 
@@ -12,7 +16,7 @@ OpenDNP3 has a few bells and whistles that allow you optimize your binary for si
 
 Feeding all of these options to configure and optimizing for size would look like:
 ```
-$ ./configure --enable-opendnp3nomaster --enable-opendnp3noserial "CXXFLAGS=-Os -DOPENDNP3_SUPPRESS_LOG_LOCATION -DOPENDNP3_SUPPRESS_EXCEPTION_DESCRIPTION -DOPENDNP3_LIMIT_VISIBILITY"
+$ ./configure --enable-opendnp3nomaster --enable-opendnp3nomocks --enable-opendnp3noserial "CXXFLAGS=-Os -DOPENDNP3_SUPPRESS_LOG_LOCATION -DOPENDNP3_SUPPRESS_EXCEPTION_DESCRIPTION -DOPENDNP3_LIMIT_VISIBILITY"
 ```
 
 When you go to install your library don't forget to strip it to further reduce the size:
