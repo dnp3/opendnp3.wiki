@@ -22,8 +22,8 @@ When you go to install your library don't forget to strip it to further reduce t
 $ sudo make install-strip
 ```
 
-As of 02/22/13 this process produced the following x86 library size with G++4.7:
+As of 02/23/13 this process produced the following x86 library size with G++4.7:
 
 ```
-880692 Feb 22 12:32 /usr/lib/libopendnp3.so.1.0.1
+769716 Feb 23 19:56 /usr/lib/libopendnp3.so.1.0.1
 ```
