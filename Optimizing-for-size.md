@@ -6,7 +6,7 @@ OpenDNP3 has a few bells and whistles that allow you optimize your binary for si
 
 * **--enable-opendnp3nomocks** - OpenDNP3 contains a few interface reference implementations shared by demos and tests. This configure options strips these out. 
 
-* **-DOPEN_DNP3_SUPPRESS_LOG_LOCATION** - For debugging purposes, file and line number location gets compiled into the library as string literals. This can be stripped out with this directive.
+* **-DOPENDNP3_SUPPRESS_LOG_LOCATION** - For debugging purposes, file and line number location gets compiled into the library as string literals. This can be stripped out with this directive.
 
 * **-DOPENDNP3_STRIP_LOG_MESSAGES** - Strips out log messages, associated ToString functions and exception descriptions.
 
