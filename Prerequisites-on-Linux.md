@@ -1,10 +1,10 @@
-## g++ 4.7.x
+## g++ 4.6.x
 
 The reason the compiler support required is so cutting edge is because of C++11. This was done primarily to reduce the required pieces of Boost. Installation may vary from platform to platform.
 
-**Ubuntu 12.04**
+**Ubuntu 12.04** (note that 4.6 or newer may also be available)
 ```
-$ sudo apt-get install g++-4.7
+$ sudo apt-get install g++-4.6
 ```
 **Fedora18**  
 Use the package manager to install gcc and gcc-c++ or:-
