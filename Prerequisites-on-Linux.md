@@ -43,7 +43,7 @@ $ wget http://sourceforge.net/projects/boost/files/boost/1.52.0/boost_1_52_0.tar
 $ tar -xvf boost.tar.gz
 $ cd boost_1_52_0
 $ ./bootstrap.sh
-$ sudo ./b2 install --prefix=user --with-system --with-test
+$ sudo ./b2 install --prefix=usr --with-system --with-test
 ```
 
 If you just want to go ahead and install ALL of boost in case you want it for something else in the future just leave off the '--with-' statements. The prefix given may vary for another Linux disto.
