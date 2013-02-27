@@ -3,6 +3,7 @@ Table of Contents
     * [[Compared to Modbus]]
     * [[Compared to IEC61850]]    
 * [[Introduction to OpenDNP3]]
+    * [[Where's the super-loop?]]
     * [[No MCUs?!]]
     * [[Scalable architecture]]
     * [[Control types and modes]]
