@@ -17,4 +17,4 @@ void main()
 
 While OK for some classes of embedded systems, this pattern is **wildly inappropriate** for applications on an operating system. It forces the application developer to make a trade-off between response latency and CPU usage by deciding how much to wait between each iteration of the loop. It also means the CPU churns while the system is doing nothing at all so that the loop can poll for events.
 
-Operating systems were designed to avoid this type of architectural configuration. Modern applications are written using interrupt based I/O and events to avoid needless CPU churn.
+Operating systems were designed, in part, to avoid this type of architectural configuration. Modern applications are written using interrupt based I/O and events to avoid needless CPU churn.
