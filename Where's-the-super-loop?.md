@@ -1,3 +1,5 @@
+OpenDNP3 uses 100% asynchronous, interrupt based I/O. This means that when the system is idle, no CPU gets used. It also means that there is no trade-off between latency and CPU usage as described below.
+
 Competitor's products are based on an embedded design pattern known as the the [super loop](http://en.wikibooks.org/wiki/Embedded_Systems/Super_Loop_Architecture). Such applications typically have the following structure:
 
 ```c
