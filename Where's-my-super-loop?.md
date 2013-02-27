@@ -12,3 +12,5 @@ void main()
   }
 }
 ```
+
+While OK for some classes of embedded systems, this pattern is **wildly inappropriate** for applications on an operating system.
