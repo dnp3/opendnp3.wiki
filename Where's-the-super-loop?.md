@@ -1,6 +1,6 @@
 OpenDNP3 uses 100% event based I/O taking advantage of your operating system's interrupt handling abstractions. This means that your CPU doesn't churn while idle and you don't have to make a trade-off between latency and CPU usage.
 
-Competitor's products are based on an embedded design pattern known as the [super loop](http://en.wikibooks.org/wiki/Embedded_Systems/Super_Loop_Architecture). This style is a 30 year regression back to when microcomputers were first introduced and should only be used for the most trivial applications. Such applications typically have the following format:
+Competitor's products are based on an embedded design pattern known as the [super loop](http://en.wikibooks.org/wiki/Embedded_Systems/Super_Loop_Architecture). This style is a 30 year regression back to when microcomputers were first introduced and should only be used for the most trivial applications. Such applications typically have the following structure:
 
 ```c
 void main()
