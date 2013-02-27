@@ -5,12 +5,12 @@ Competitor's products are based on an embedded design pattern known as the [supe
 ```c
 void main()
 {
-  init();
+  init(); // setup resource to be used
   while(true)
   {
-    check_for_data();
-    check_timers();
-    delay_for_next_loop(); // trade-off between CPU usage and latency
+    check_for_data(); // check for arrival of data at sockets / serial ports
+    check_timers(); // check to see if any timers have expired
+    delay_for_next_loop(); // sleep (trade-off between CPU usage and latency)
   }
 }
 ```
