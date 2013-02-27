@@ -8,7 +8,7 @@ void main()
   {
     check_for_data();
     check_timers();
-    delay_for_next_loop(); // this is optional
+    delay_for_next_loop(); // trade-off between CPU usage and latency
   }
 }
 ```
