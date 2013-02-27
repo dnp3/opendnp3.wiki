@@ -8,9 +8,9 @@ void main()
   {
     check_for_data();
     check_timers();
-    delay_for_next_loop();
+    delay_for_next_loop(); // this is optional
   }
 }
 ```
 
-While OK for some classes of embedded systems, this pattern is **wildly inappropriate** for applications on an operating system.
+While OK for some classes of embedded systems, this pattern is **wildly inappropriate** for applications on an operating system. It forces the application developer to make a trade between response latency and CPU usage by deciding how much to wait between each iteration of the loop.
