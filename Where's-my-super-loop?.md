@@ -1,4 +1,4 @@
-Competitor product's architectures are based on an embedded design pattern known as the the [super loop](http://en.wikibooks.org/wiki/Embedded_Systems/Super_Loop_Architecture). When using the pattern on an MCU, an application typically looks like:
+Competitor product's architectures are based on an embedded design pattern known as the the [super loop](http://en.wikibooks.org/wiki/Embedded_Systems/Super_Loop_Architecture). Such applications typically have the following format:
 
 ```c
 void main()
