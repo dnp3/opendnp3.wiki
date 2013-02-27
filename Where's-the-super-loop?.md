@@ -6,7 +6,7 @@ Competitor's products are based on an embedded design pattern known as the [supe
 void main()
 {
   init(); // setup resource to be used
-  while(true)
+  while(true) // repeat forever
   {
     check_for_data(); // check for arrival of data at sockets / serial ports
     check_timers(); // check to see if any timers have expired
