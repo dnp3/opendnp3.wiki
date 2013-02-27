@@ -13,4 +13,6 @@ void main()
 }
 ```
 
-While OK for some classes of embedded systems, this pattern is **wildly inappropriate** for applications on an operating system. It forces the application developer to make a trade between response latency and CPU usage by deciding how much to wait between each iteration of the loop.
+While OK for some classes of embedded systems, this pattern is **wildly inappropriate** for applications on an operating system. It forces the application developer to make a trade between response latency and CPU usage by deciding how much to wait between each iteration of the loop. It also means the CPU churns while the system is doing nothing at all so that the loop can poll for events.
+
+Operating systems use interrupt handlers to avoid polling. Modern applications are written in using interrupt based I/O and events to avoid this needless churn. OpenDNP3 uses 100% pure asynchronous I/O so that no such trade-off is required. You get maximum CPU efficiency and minimum latency.
