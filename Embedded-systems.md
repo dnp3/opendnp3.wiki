@@ -19,7 +19,7 @@ env CPPFLAGS="-I/home/jadamcrain/x-tools/arm-unknown-linux-gnueabi/include" ../d
 You need to then copy your compiled Boost libraries and OpenDNP3 over to the PI using SCP or Filezilla (I personally prefer this). 
 
 ```
-pi@raspberrypi ~ $ ls /usr//lib/libboost_*
+pi@raspberrypi ~ $ ls /usr/lib/libboost_*
 /usr//lib/libboost_prg_exec_monitor.so.1.53.0  /usr//lib/libboost_system.so.1.53.0  /usr//lib/libboost_unit_test_framework.so.1.53.0
 pi@raspberrypi ~ $ ls /usr/lib/libopendnp3*
 /usr/lib/libopendnp3.so.1.0.1
