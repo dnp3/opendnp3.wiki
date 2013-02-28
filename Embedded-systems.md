@@ -24,3 +24,6 @@ pi@raspberrypi ~ $ ls /usr/lib/libboost_*
 pi@raspberrypi ~ $ ls /usr/lib/libopendnp3*
 /usr/lib/libopendnp3.so.1.0.1
 ```
+
+Before trying to write an applications using OpenDNP3 for your embedded system, make sure the test suite passes first. The test suite runs some pretty aggressive integration tests, so be patient with the little Pi. For less capable systems, you may want to turn down some of the integration testing.
+
