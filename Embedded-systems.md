@@ -6,4 +6,11 @@ The [Raspberry Pi](http://www.raspberrypi.org/) is a great platform to start lea
 
 Lots of different tool-chains will work, but [this guide](http://www.kitware.com/blog/home/post/426) can show you how to build one yourself using crosstool-ng. It can build crosstool chains for a variety of platforms like ARM, powerPC, etc. After you have a working toolchain, test it with some trivial example apps before proceeding with cross-compiling OpenDNP3.
 
-The first step is to build boost for the Pi. Follow the directions [here](http://www.boost.org/boost-build2/doc/html/bbv2/tasks/crosscompile.html).  Remember, you only need Boost::System and Boost::Test, so don't worry about the rest.
+The first step is to build boost for the Pi. Follow the directions [here](http://www.boost.org/boost-build2/doc/html/bbv2/tasks/crosscompile.html).  Remember, you only need Boost::System and Boost::Test.
+
+With ARM libraries for Boost, you're ready to use autotools to cross-compile. My invocation of configure looked like:
+
+```
+env CPPFLAGS="-I/home/jadamcrain/x-tools/arm-unknown-linux-gnueabi/include" ../dnp3/configure --host=arm-unknown-linux-gnueabi --build=i686-pc-linux-gnu --with-boost-libdir=/home/jadamcrain/x-tools/arm-unknown-linux-gnueabi/lib LDFLAGS="-lpthread" CXXFLAGS=-Os
+```
+
