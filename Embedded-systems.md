@@ -27,3 +27,13 @@ pi@raspberrypi ~ $ ls /usr/lib/libopendnp3*
 
 Before trying to write an applications using OpenDNP3 for your embedded system, make sure the test suite passes first. The test suite runs some pretty aggressive integration tests, so be patient with the little Pi. For less capable systems, you may want to turn down some of the integration testing.
 
+```
+pi@raspberrypi ~/xtool $ ./dnp3test --show_progress
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+Running 458 test cases...
+***************************************************
+
+*** No errors detected
+```
