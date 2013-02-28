@@ -16,3 +16,4 @@ With ARM libraries for Boost, you're ready to use autotools to cross-compile. My
 env CPPFLAGS="-I/home/jadamcrain/x-tools/arm-unknown-linux-gnueabi/include" ../dnp3/configure --host=arm-unknown-linux-gnueabi --build=i686-pc-linux-gnu --with-boost-libdir=/home/jadamcrain/x-tools/arm-unknown-linux-gnueabi/lib LDFLAGS="-lpthread" CXXFLAGS=-Os
 ```
 
+You need to then copy your compiled Boost libraries and OpenDNP3 over to the PI using SCP or Filezilla (I personally prefer this).
