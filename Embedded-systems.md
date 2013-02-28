@@ -4,4 +4,4 @@ OpenDNP3 can be run on a variety of embedded systems. You'll need a cross compil
 
 The [Raspberry Pi](http://www.raspberrypi.org/) is a great platform to start learning about cross-compiling. You can compile OpenDNP3 on the Pi itself, but since it's a fairly large library, you'll probably want to cross-compile.
 
-Lots of different tool-chains will work, but [this guide](http://www.kitware.com/blog/home/post/426) on how to build one yourself using crosstool-ng works particularly well. It can build crosstool chains for a variety of platforms like ARM, powerPC, etc.
+Lots of different tool-chains will work, but [this guide](http://www.kitware.com/blog/home/post/426) can show you how to build one yourself using crosstool-ng. It can build crosstool chains for a variety of platforms like ARM, powerPC, etc.
