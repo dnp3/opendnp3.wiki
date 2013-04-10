@@ -1,4 +1,3 @@
-
 ```
 ./configure --with-lcov
 ```
