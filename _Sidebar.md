@@ -12,6 +12,7 @@ Table of Contents
     * [[Linux|Prerequisites-on-Linux]]
     * [[Windows|Prerequisites-on-Windows]]
 * [[Building on Linux|Building-on-Linux]]
+    * [[Building with Coverage|Building-with-coverage]]
 * [[Building on Windows|Building-on-Windows]]
 * [[Embedded systems]]
     * [[Optimizing for size]]
