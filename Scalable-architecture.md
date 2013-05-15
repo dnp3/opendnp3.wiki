@@ -4,5 +4,5 @@ One way to understand why this is so important is to consider how your computer 
 
 [[/images/no-blocking.gif]]
 
-OpenDNP3 uses 100% non-blocking I/O under the hood. That's why it scales so well. Many systems have a hard time bringing up and maintaining more than a couple hundred socket connections. OpenDNP3 easily scales right up to the operating system limit, all while using a small amount of CPU and RAM.
+OpenDNP3 uses 100% non-blocking I/O under the hood. That's why it scales so well. Many systems in the industry have a hard time bringing up and maintaining more than a couple hundred socket connections. OpenDNP3 easily scales right up to the operating system limit, all while using a small amount of CPU and RAM.
 
