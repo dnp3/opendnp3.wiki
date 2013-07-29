@@ -13,7 +13,7 @@ bjam.exe toolset=msvc --with-system --with-test --with-date_time
 You can put the headers and libraries anywhere you like, but you must define two environment variables that Visual Studio will be looking for:
 
 ```
-BOOST_INCLUDE = <path to the include sub-directory of the boost distribution>
+BOOST_HOME = <path to the directory of the boost distribution>
 BOOST_LIB = <path where the boost libraries were built or deployed>
 ```
 ## Java (optional)
