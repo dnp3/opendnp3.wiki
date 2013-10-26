@@ -1,5 +1,5 @@
 Table of Contents
-* [[Introduction to DNP3|Home]]
+* [[Introduction to DNP3|Introduction-To-DNP3]]
     * [[Compared to Modbus]]
     * [[Compared to IEC61850]]    
 * [[Introduction to OpenDNP3]]
