@@ -10,9 +10,3 @@ We won't be adding new features, but we will fix any critical bugs.
 check out the [milestones page](https://github.com/automatak/dnp3/issues/milestones).
 
 
-Formatting of the code should only be done w/ astyle:
-
-```
-astyle -R ./*.h --options=./config/astyle.cfg
-astyle -R ./*.cpp --options=./config/astyle.cfg
-```
