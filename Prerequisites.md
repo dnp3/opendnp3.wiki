@@ -10,6 +10,8 @@ The usage of boost has been substantially reduced from the original open source 
 
 This is the default. To achieve steady timer support, it uses the boost::asio::steady_timer typedef added in 1.50.0.  You don't have to do anything special to use this.
 
+**Avoid Boost::ASIO 1.54 for Linux there's a regression that will cause you grief**
+
 ## Boost libraries < version 1.50.0
 
 The pre-processor directive OPENDNP3_BOOST_TIMER_PATCH must be defined to use BOOST versions prior to 1.50.0. Using autotools, this looks like:
