@@ -14,7 +14,7 @@ check out the [milestones page](https://github.com/automatak/dnp3/issues/milesto
 There are many ways you can contribute:
 
 * Just be a good user. Report bugs and request features.
-* Learn the library and add features or fix bugs
+* Learn the library and add features or fix bugs.
 * Contribute documentation. Either in-code, wiki, or standalone.
 
 Join the [Google Group](https://groups.google.com/forum/#!forum/automatak-dnp3) and express your interest!
