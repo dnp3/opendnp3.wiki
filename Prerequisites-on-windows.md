@@ -10,6 +10,8 @@ Installing Boost is pretty easy once you have VS installed. You can actually use
 bjam.exe toolset=msvc --with-system --with-test --with-date_time
 ```
 
+If you're doing a 64bit build, you can set this option with the "address-model=64" setting.
+
 You can put the headers and libraries anywhere you like, but you must define two environment variables that Visual Studio will be looking for:
 
 ```
