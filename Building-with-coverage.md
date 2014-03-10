@@ -8,6 +8,11 @@
 ./configure CXXFLAGS=-g --with-lcov --disable-shared
 ```
 
+Also got this working with
+```
+./configure CXXFLAGS="--coverage -g -O0" LDFLAGS="--coverage -g -O0"
+```
+
 the console output should show a line near the bottom: configure: --with-lcov=yes
 
 ```
