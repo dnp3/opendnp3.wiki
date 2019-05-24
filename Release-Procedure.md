@@ -10,7 +10,7 @@
 
 ## performing the release
 
-1) Update version numbers in CMake
+1) Update version numbers in CMake. The .NET bindings automatically use this version number as well.
 
 2) Run the maven release plugin to update the versions in POMs and create the tags
 
