@@ -7,6 +7,7 @@
     * docs in C#
     * opendnp3 guide
 3) Ensure that GCC/Clang build with "-Wall -Werror" for x32 and x64 builds
+4) Check that the Nuget API key for Appveyor is still valid (expires every year)
 
 ## performing the release
 
