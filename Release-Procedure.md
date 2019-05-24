@@ -12,7 +12,9 @@
 
 1) Update version numbers in CMake. The .NET bindings automatically use this version number as well.
 
-2) Run the maven release plugin to update the versions in POMs and create the tags
+2) Update version number in `config/doxygen.config`.
+
+3) Run the maven release plugin to update the versions in POMs and create the tags
 
 ```
 cd java
@@ -22,9 +24,11 @@ Add the release version and new development (snapshot) version when prompted.
 
 This will create two commits (one w/ release versions in POMs and another following it with the snapshot versions). It will also create a tag, e.g. "2.3.0".
 
-3) If all seems right:
+4) If all seems right:
 
 ```
 git push origin master --tags
 ```
+
+5) Generate doxygen `doxygen config/doxygen.config` and publish it.
 
