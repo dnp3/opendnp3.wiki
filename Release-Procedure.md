@@ -33,5 +33,7 @@ This will create two commits (one w/ release versions in POMs and another follow
 git push origin master --tags
 ```
 
-6) Generate doxygen `doxygen config/doxygen.config` and publish it.
+6) Generate doxygen `doxygen config/doxygen.config` and publish it if this is a major release with any changes to the public API.
+
+7) Mark the new tag as a release via Github so users see it as such.
 
