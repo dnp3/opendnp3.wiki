@@ -15,9 +15,11 @@
 
 2) Update version number in `config/doxygen.config`.
 
-3) Update the Changelog.
+3) Update version of here: https://github.com/dnp3/opendnp3-dnp4s-driver/blob/master/pom.xml
 
-4) Run the maven release plugin to update the versions in POMs and create the tags
+4) Update the Changelog.
+
+5) Run the maven release plugin to update the versions in POMs and create the tags
 
 ```
 cd java
@@ -27,13 +29,13 @@ Add the release version and new development (snapshot) version when prompted.
 
 This will create two commits (one w/ release versions in POMs and another following it with the snapshot versions). It will also create a tag, e.g. "2.3.0".
 
-5) If all seems right:
+6) If all seems right:
 
 ```
 git push origin master --tags
 ```
 
-6) Generate doxygen `doxygen config/doxygen.config` and publish it if this is a major release with any changes to the public API.
+7) Generate doxygen `doxygen config/doxygen.config` and publish it if this is a major release with any changes to the public API.
 
-7) Mark the new tag as a release via Github so users see it as such.
+8) Mark the new tag as a release via Github so users see it as such.
 
