@@ -25,6 +25,12 @@
 cd java
 mvn release:prepare
 ```
+or to skip the tests:
+
+```
+mvn -Darguments=-DskipTests release:prepare  
+```
+
 Add the release version and new development (snapshot) version when prompted.
 
 This will create two commits (one w/ release versions in POMs and another following it with the snapshot versions). It will also create a tag, e.g. "2.3.0".
