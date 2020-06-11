@@ -11,15 +11,17 @@
 
 ## performing the release
 
-1) Update version numbers in CMake. The .NET bindings automatically use this version number as well.
+1) Checkout the `release` branch and merge `develop` into it.
 
-2) Update version number in `config/doxygen.config`.
+2) Update version numbers in CMake. The .NET bindings automatically use this version number as well.
 
-3) Update version of here: https://github.com/dnp3/opendnp3-dnp4s-driver/blob/master/pom.xml
+3) Update version number in `config/doxygen.config`.
 
-4) Update the Changelog.
+4) Update version of here: https://github.com/dnp3/opendnp3-dnp4s-driver/blob/master/pom.xml
 
-5) Run the maven release plugin to update the versions in POMs and create the tags
+5) Update the Changelog.
+
+6) Run the maven release plugin to update the versions in POMs and create the tags
 
 ```
 cd java
@@ -35,13 +37,13 @@ Add the release version and new development (snapshot) version when prompted.
 
 This will create two commits (one w/ release versions in POMs and another following it with the snapshot versions). It will also create a tag, e.g. "2.3.0".
 
-6) If all seems right:
+7) If all seems right:
 
 ```
-git push origin master --tags
+git push origin release --tags
 ```
 
-7) Generate doxygen `doxygen config/doxygen.config` and publish it if this is a major release with any changes to the public API.
+8) Generate doxygen `doxygen config/doxygen.config` and publish it if this is a major release with any changes to the public API.
 
-8) Mark the new tag as a release via Github so users see it as such.
+9) Mark the new tag as a release via Github so users see it as such.
 
